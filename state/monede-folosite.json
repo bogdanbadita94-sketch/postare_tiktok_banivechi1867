@@ -1,0 +1,490 @@
+{
+  "note": "Monede/loturi folosite deja in repo-ul tiktok-bani-vechi-cloud (pentru a evita repetarea).",
+  "clips": [
+    {
+      "clip": "1-leu-1870-3d-test-rotatie",
+      "coin": "1 leu 1870 C Bucuresti, argint 835, KM# 6, Schaffer/Stambuliu 005; Künker: 'Prachtexemplar. Winz. Kratzer, fast Stempelglanz' (fara slab, fara grad NGC/PCGS)",
+      "lot_page": "https://www.kuenker.de/rumaenien-koenigreich-karl-i.-1866-1914.-1-leu-1870-c-bukarest./175182"
+    },
+    {
+      "clip": "1-leu-1870-ngc-ms65-kuenker-rotatie",
+      "coin": "1 leu 1870 C Bucuresti, argint 835, KM# 6, Schaffer/Stambuliu 005, NGC MS65 (cert. 8589342-001), in slab",
+      "lot_page": null
+    },
+    {
+      "clip": "1-leu-1873-au-details-pegasus-3d-rotatie",
+      "coin": "1 leu 1873 Bruxelles, Carol I (Domnitor), NGC AU Details, revers zgariat (mentiune pe eticheta NGC: REV SCRATCHED)",
+      "lot_page": "https://pegasusauctions.com/product/al845-romania-carol-i-1-leu-1873-brussels-mint-silver-ngc-au-details/"
+    },
+    {
+      "clip": "1-leu-1881-ms64-pegasus-3d-rotatie",
+      "coin": "1 leu 1881 V Viena, argint, KM# 14, Schaffer/Stambuliu 021, NGC MS64",
+      "lot_page": "https://pegasusauctions.com/product/05-05-2013-auction-2-2823-romania-carol-i-1866-1914-leu-1881-v-vienna-silver-ngc-ms64/"
+    },
+    {
+      "clip": "1-leu-1884-aunc-katz-rotatie",
+      "coin": "1 leu 1884 B Bucuresti, argint 835, KM# 22, XF/AUNC",
+      "lot_page": null
+    },
+    {
+      "clip": "1-leu-1894-spl-bolaffi-rotatie",
+      "coin": "1 leu 1894 Bruxelles, argint 835, KM# 24, SPL",
+      "lot_page": null
+    },
+    {
+      "clip": "1-leu-1900-ms63-pegasus-3d-rotatie",
+      "coin": "1 leu 1900 Carol I, argint, NGC MS63 (cert. 5949870-014)",
+      "lot_page": "https://pegasusauctions.com/product/ag609-romania-carol-i-1-leu-1900-silver-ngc-ms63/"
+    },
+    {
+      "clip": "1-leu-1901-ms64-rotatie",
+      "coin": "1 leu 1901 Hamburg, NGC MS64",
+      "lot_page": null
+    },
+    {
+      "clip": "1-leu-1906-ms65-pegasus-3d-rotatie",
+      "coin": "1 leu 1906 Brussels, 40 de ani de domnie Carol I (1866-1906), argint, NGC MS65 (cert. 5949870-015)",
+      "lot_page": "https://pegasusauctions.com/product/ag610-romania-carol-i-1-leu-1906-40th-anniversary-of-reign-brussels-silver-ngc-ms65/"
+    },
+    {
+      "clip": "1-leu-1911-rotatie",
+      "coin": null,
+      "lot_page": null
+    },
+    {
+      "clip": "1-leu-1914-ms65-rotatie",
+      "coin": "1 leu 1914 argint (Carol I), NGC MS65",
+      "lot_page": null
+    },
+    {
+      "clip": "1-leu-1914-ms66-katz-rotatie",
+      "coin": "1 leu 1914 argint (Carol I), PCGS MS66 (grad din titlul lotului Katz)",
+      "lot_page": null
+    },
+    {
+      "clip": "1-leu-1924-ms64-pegasus-3d-rotatie",
+      "coin": "1 leu 1924 Poissy, Ferdinand I, planseta groasa (thick planchet), NGC MS64 (grad de pe eticheta capsulei din fotografie)",
+      "lot_page": "https://pegasusauctions.com/product/am309-romania-ferdinand-1-leu-1924-poissy-mint-thick-planchet-ngc-ms64/"
+    },
+    {
+      "clip": "1-leu-1938-ms65-pegasus-3d-rotatie",
+      "coin": "1 leu 1938, Carol II (alama), NGC MS65 (grad de pe eticheta capsulei din fotografie)",
+      "lot_page": "https://pegasusauctions.com/product/am311-romania-carol-ii-1-leu-1938-ngc-ms65/"
+    },
+    {
+      "clip": "1-leu-1947-ms64-pegasus-3d-rotatie",
+      "coin": "1 leu 1947 Bucuresti, Mihai I (alama), NGC MS64 (grad de pe eticheta capsulei din fotografie)",
+      "lot_page": "https://pegasusauctions.com/product/an091-romania-mihai-i-1-leu-1947-bucharest-mint-ngc-ms64/"
+    },
+    {
+      "clip": "10-bani-1867-ms65-rotatie",
+      "coin": "10 bani 1867 Birmingham (Heaton), NGC MS65 BN",
+      "lot_page": null
+    },
+    {
+      "clip": "10-bani-1906-unc-katz-rotatie",
+      "coin": "10 bani 1906 J (Hamburg) cupru-nichel, UNC",
+      "lot_page": null
+    },
+    {
+      "clip": "10-bani-1955-ms67-pegasus-3d-rotatie-lenta",
+      "coin": "10 bani 1955 Bucuresti, Republica Populara Romana, NGC MS67 (grad de pe eticheta capsulei din fotografie)",
+      "lot_page": "https://pegasusauctions.com/product/a13-576-romania-peoples-republic-10-bani-1955-bucharest-mint-schaffer-stambuliu-170-ngc-ms67/"
+    },
+    {
+      "clip": "10-lei-1930-paris-ms66-pegasus-3d-rotatie",
+      "coin": "10 lei 1930 Paris, Carol II, NGC MS66 (cert. 8591335-023), Lavrillier, Schaffer/Stambuliu 090c",
+      "lot_page": "https://pegasusauctions.com/product/am312-romania-carol-ii-10-lei-1930-paris-mint-ngc-ms66/"
+    },
+    {
+      "clip": "100-lei-1906-bruxelles-axf-lot2343-sincona-3d-rotatie",
+      "coin": "100 lei 1906 Bruxelles, Carol I, 40 de ani de domnie (aur, 32,19 g, doar 3 000 ex.), About Extremely Fine (grad din descrierea Sincona, neverificat independent), mici zgarieturi",
+      "lot_page": "https://auktionen.sincona.com/en-us/auctions/lots/174518"
+    },
+    {
+      "clip": "100-lei-1906-bruxelles-xf-lot3459-sincona-3d-rotatie",
+      "coin": "100 lei 1906 Bruxelles, Carol I, 40 de ani de domnie (aur, 32,25 g, doar 3 000 ex.), Extremely Fine (grad din descrierea Sincona, neverificat independent), mici zgarieturi",
+      "lot_page": "https://auktionen.sincona.com/en-us/auctions/lots/164914"
+    },
+    {
+      "clip": "100-lei-1906-bruxelles-xf-sincona-3d-rotatie",
+      "coin": "100 lei 1906 Bruxelles, Carol I, 40 de ani de domnie (aur, 32,29 g, doar 3 000 ex.), Extremely Fine (grad din descrierea casei de licitatii, neverificat independent)",
+      "lot_page": "https://auktionen.sincona.com/en-us/auctions/lots/174517"
+    },
+    {
+      "clip": "100-lei-1906-ms64-rotatie",
+      "coin": "100 lei 1906 aur, 40 de ani de domnie, NGC MS64★",
+      "lot_page": null
+    },
+    {
+      "clip": "100-lei-1922-aur-ms63-sincona-3d-rotatie",
+      "coin": "100 lei 1922 Londra, Ferdinand I, incoronarea \"Primul Rege al Romaniei\", aur, 32,21 g, Schaffer/Stambuliu 85, Fr. 9, NGC MS63",
+      "lot_page": "https://auktionen.sincona.com/en-us/auctions/lots/174521"
+    },
+    {
+      "clip": "100-lei-1922-aur-xf-fdc-sincona-3d-rotatie",
+      "coin": "100 lei 1922 Londra, Ferdinand I, incoronare (aur, 32,21 g), Extremely fine-uncirculated (grad din descrierea Sincona, neverificat independent), mici zgarieturi",
+      "lot_page": "https://auktionen.sincona.com/en-us/auctions/lots/164922"
+    },
+    {
+      "clip": "100-lei-1922-ms62-rotatie",
+      "coin": "100 lei 1922 aur (Ferdinand I, încoronare), NGC MS62",
+      "lot_page": null
+    },
+    {
+      "clip": "100-lei-1932-au55-pegasus-3d-rotatie",
+      "coin": "100 lei 1932 Paris, Carol II, argint, NGC AU55 (grad de pe eticheta capsulei din fotografie)",
+      "lot_page": "https://pegasusauctions.com/product/am142-romania-carol-ii-100-lei-1932-paris-mint-silver-ngc-au55/"
+    },
+    {
+      "clip": "100-lei-1940-aur-ms64-sincona-3d-rotatie",
+      "coin": "100 lei 1940 Bucuresti, Carol II, 10 ani de domnie (aur, 31,90 g, doar 346 ex.), NGC MS64 - cel mai bine cotat exemplar NGC dupa casa de licitatii (grad din descrierea Sincona, neverificat independent)",
+      "lot_page": "https://auktionen.sincona.com/en-us/auctions/lots/164942"
+    },
+    {
+      "clip": "100-lei-1940-ms61-sincona-rotatie",
+      "coin": "100 lei 1940 Bucuresti, aur 900, 32,59 g, Fr. 19 / Schl. 21 / Schaffer-Stambuliu 111, NGC MS61",
+      "lot_page": "https://auktionen.sincona.com/en-us/auctions/lots/164943"
+    },
+    {
+      "clip": "100-lei-1943-ms65-pegasus-3d-rotatie",
+      "coin": "100 lei 1943 Bucuresti, Mihai I (aliaj nichel-cupru), NGC MS65 (grad de pe eticheta capsulei din fotografie)",
+      "lot_page": "https://pegasusauctions.com/product/am319-romania-mihai-i-100-lei-1943-bucharest-mint-ngc-ms65/"
+    },
+    {
+      "clip": "100000-lei-1946-ms64-pegasus-3d-rotatie",
+      "coin": "100 000 lei 1946 Bucuresti, Mihai I, argint, NGC MS64 (grad de pe eticheta capsulei vizibila in fotografie)",
+      "lot_page": "https://pegasusauctions.com/product/am857-romania-mihai-i-100000-lei-1946-bucharest-mint-silver-ngc-ms64/"
+    },
+    {
+      "clip": "12-5-lei-1906-aur-gxf-sincona-3d-rotatie",
+      "coin": "12 1/2 lei 1906 Bruxelles, Carol I, 40 de ani de domnie (aur, 4,02 g), Good extremely fine (grad din descrierea Sincona, neverificat independent), mici zgarieturi",
+      "lot_page": "https://auktionen.sincona.com/en-us/auctions/lots/164920"
+    },
+    {
+      "clip": "2-bani-1867-ms66rd-pegasus-3d-rotatie-lenta",
+      "coin": "2 bani 1867 Heaton (Birmingham), Carol I Domnitor (cupru), NGC MS66 RD (grad de pe eticheta capsulei din fotografie)",
+      "lot_page": "https://pegasusauctions.com/product/am134-romania-carol-i-2-bani-1867-heaton-mint-ngc-ms66rd/"
+    },
+    {
+      "clip": "2-bani-1881-aunc-rotatie",
+      "coin": "2 bani 1881 B (Bucuresti), cupru, AUNC (fara grad numeric)",
+      "lot_page": null
+    },
+    {
+      "clip": "2-bani-1900-unc-katz-rotatie",
+      "coin": "2 bani 1900 B Hamburg, bronz, KM# 27, UNC cu luciu rosu complet",
+      "lot_page": null
+    },
+    {
+      "clip": "2-lei-1875-au-coinsee-rotatie",
+      "coin": "2 lei 1875 Bruxelles, argint, AU/AU",
+      "lot_page": null
+    },
+    {
+      "clip": "2-lei-1875-rotatie",
+      "coin": "2 lei 1875",
+      "lot_page": null
+    },
+    {
+      "clip": "2-lei-1881-v-ms63-pegasus-3d-rotatie",
+      "coin": "2 lei 1881 V Viena, Carol I, argint, NGC MS63 (cert. 2794817-039)",
+      "lot_page": "https://pegasusauctions.com/product/ab624-romania-carol-i-2-lei-1881-v-vienna-silver-ngc-ms63/"
+    },
+    {
+      "clip": "2-lei-1912-rotatie",
+      "coin": null,
+      "lot_page": null
+    },
+    {
+      "clip": "2-lei-1914-ms64-pegasus-3d-rotatie",
+      "coin": "2 lei 1914 Carol I (taranca cu fus), argint, NGC MS64 (cert. 8582036-084)",
+      "lot_page": "https://pegasusauctions.com/product/al179-romania-carol-i-2-lei-1914-silver-ngc-ms64/"
+    },
+    {
+      "clip": "2-lei-1922-probe-nichel-sincona-3d-rotatie",
+      "coin": "2 lei 1922, Ferdinand I, PROBA (pattern) in nichel, 6,64 g, 27,4 mm, Extremely fine-uncirculated (grad din descrierea casei de licitatii, neverificat independent). Nu este moneda de circulatie.",
+      "lot_page": "https://auktionen.sincona.com/en-us/auctions/lots/164936"
+    },
+    {
+      "clip": "2-lei-1950-ms64-pegasus-3d-rotatie-lenta",
+      "coin": "2 lei 1950 Bucuresti, Republica Populara Romana (alama), NGC MS64 (grad de pe eticheta capsulei din fotografie)",
+      "lot_page": "https://pegasusauctions.com/product/an092-romania-peoples-republic-2-lei-1950-bucharest-mint-ngc-ms64/"
+    },
+    {
+      "clip": "20-bani-1900-aunc-katz-rotatie",
+      "coin": "20 bani 1900 Bruxelles, cupru-nichel, KM# 30, AUNC",
+      "lot_page": null
+    },
+    {
+      "clip": "20-lei-1870-c-au58-sincona-3d-rotatie",
+      "coin": "20 lei 1870 C Bucuresti, Carol I Domnitor (aur, 6,43 g), NGC AU58 (grad din descrierea Sincona, neverificat independent)",
+      "lot_page": "https://auktionen.sincona.com/en-us/auctions/lots/164910"
+    },
+    {
+      "clip": "20-lei-1883-b-ms62-pegasus-3d-rotatie",
+      "coin": "20 lei 1883 B Bucuresti, Carol I, aur, NGC MS62 (cert. 8440762-008)",
+      "lot_page": "https://pegasusauctions.com/product/al721-romania-carol-i-20-lei-1883-b-bucharest-mint-gold-ngc-ms62/"
+    },
+    {
+      "clip": "20-lei-1883-b-vf-sincona-3d-rotatie",
+      "coin": "20 lei 1883 B Bucuresti, Carol I (aur, 6,43 g), Very fine (grad din descrierea Sincona, neverificat independent), zgarieturi",
+      "lot_page": "https://auktionen.sincona.com/en-us/auctions/lots/164912"
+    },
+    {
+      "clip": "20-lei-1883-spl-fdc-sima-rotatie",
+      "coin": "20 lei 1883 B aur (Carol I, Bucuresti), SPL/FDC (= UNC conform regulii utilizatorului)",
+      "lot_page": null
+    },
+    {
+      "clip": "20-lei-1890-b-sincona-3d-rotatie",
+      "coin": "20 lei 1890 B, Bucuresti, Carol I (aur), About Uncirculated (grad din descrierea casei de licitatii, neverificat independent)",
+      "lot_page": "https://auktionen.sincona.com/en-us/auctions/lots/174516"
+    },
+    {
+      "clip": "20-lei-1890-ms61-rotatie",
+      "coin": "20 lei 1890 B aur (Carol I, Bucuresti), NGC MS61 (grad din descrierea lotului)",
+      "lot_page": null
+    },
+    {
+      "clip": "20-lei-1890-ms64-rotatie",
+      "coin": "20 lei 1890 B aur (Carol I, Bucuresti), NGC MS64",
+      "lot_page": null
+    },
+    {
+      "clip": "20-lei-1906-bruxelles-axf-sincona-3d-rotatie",
+      "coin": "20 lei 1906 Bruxelles, Carol I, 40 de ani de domnie (aur, 6,45 g, 15 000 ex.), About Extremely Fine (grad din descrierea casei de licitatii, neverificat independent)",
+      "lot_page": "https://auktionen.sincona.com/en-us/auctions/lots/174520"
+    },
+    {
+      "clip": "20-lei-1922-aur-ms62-sincona-3d-rotatie",
+      "coin": "20 lei 1922 Londra, Ferdinand I, incoronare (aur, 6,44 g), NGC MS62 (grad din descrierea Sincona, neverificat independent), mici zgarieturi",
+      "lot_page": "https://auktionen.sincona.com/en-us/auctions/lots/164925"
+    },
+    {
+      "clip": "20-lei-1922-rotatie",
+      "coin": null,
+      "lot_page": null
+    },
+    {
+      "clip": "20-lei-1930-london-mihai-ms64-pegasus-3d-rotatie",
+      "coin": "20 lei 1930 London, Mihai I (Hora), NGC MS64 (cert. 8591335-027)",
+      "lot_page": "https://pegasusauctions.com/product/am310-romania-mihai-i-20-lei-1930-london-mint-ngc-ms64/"
+    },
+    {
+      "clip": "20-lei-1930-ms65-pegasus-3d-rotatie",
+      "coin": "20 lei 1930 H Carol II, NGC MS65 (cert. 8591335-024), Lavrillier",
+      "lot_page": "https://pegasusauctions.com/product/am314-romania-carol-ii-20-lei-1930-h-heaton-mint-ngc-ms65/"
+    },
+    {
+      "clip": "20-lei-1930-paris-carol-ms64-pegasus-3d-rotatie",
+      "coin": "20 lei 1930 Paris, Carol II, NGC MS64 (cert. 8591335-025), Lavrillier",
+      "lot_page": "https://pegasusauctions.com/product/am313-romania-carol-ii-20-lei-1930-paris-mint-ngc-ms64/"
+    },
+    {
+      "clip": "20-lei-1939-ms63-sincona-3d-rotatie",
+      "coin": "20 lei 1939 Bucuresti (100 de ani de la nasterea lui Carol I), aur, 6,62 g, Schaffer/Stambuliu 100, Fr. 16, NGC MS63+; doar 91 exemplare batute",
+      "lot_page": "https://auktionen.sincona.com/en-us/auctions/lots/164940"
+    },
+    {
+      "clip": "20-lei-1939-unc-details-sincona-3d-rotatie",
+      "coin": "20 lei 1939 Bucuresti, Carol II, 100 de ani de la nasterea lui Carol I (aur, 6,59 g, doar 91 ex.), NGC UNC Details, minim curatata (grad din descrierea Sincona, neverificat independent)",
+      "lot_page": "https://auktionen.sincona.com/en-us/auctions/lots/164941"
+    },
+    {
+      "clip": "20-lei-1940-aur-ms62-sincona-3d-rotatie",
+      "coin": "20 lei 1940 Bucuresti, Carol II, 10 ani de domnie (aur, 6,40 g, doar 346 ex.), NGC MS62 (grad din descrierea Sincona, neverificat independent), mici zgarieturi",
+      "lot_page": "https://auktionen.sincona.com/en-us/auctions/lots/164944"
+    },
+    {
+      "clip": "20-lei-1940-ms61-rotatie",
+      "coin": "20 lei 1940 aur (Carol II, 10 ani de domnie), NGC MS61",
+      "lot_page": null
+    },
+    {
+      "clip": "20-lei-1940-ms63-sincona-3d-rotatie",
+      "coin": "20 lei 1940 Bucuresti, aur 900, 6,51 g, 10 ani de domnie Carol II, Schaffer/Stambuliu 109, Fr. 20, NGC MS63+",
+      "lot_page": "https://auktionen.sincona.com/en-us/auctions/lots/164945"
+    },
+    {
+      "clip": "20-lei-1942-ms64-pegasus-3d-rotatie",
+      "coin": "20 lei 1942 Bucuresti, Mihai I (zinc), NGC MS64 (grad de pe eticheta capsulei din fotografie)",
+      "lot_page": "https://pegasusauctions.com/product/am317-romania-mihai-i-20-lei-1942-bucharest-mint-ngc-ms64/"
+    },
+    {
+      "clip": "20-lei-1944-sincona-fdc-3d-rotatie",
+      "coin": "20 lei 1944 Bucuresti, Mihai I (\"Ardealul nostru\", reintegrarea Transilvaniei), Schaffer/Stambuliu 129, Fr. 21; descris Vorzuglich-FDC (UNC conform regulii)",
+      "lot_page": "https://auktionen.sincona.com/en-us/auctions/lots/164946"
+    },
+    {
+      "clip": "200-lei-1945-ms65-pegasus-3d-rotatie-lenta",
+      "coin": "200 lei 1945 Bucuresti, Mihai I (alama), NGC MS65 (grad de pe eticheta capsulei din fotografie)",
+      "lot_page": "https://pegasusauctions.com/product/am322-romania-mihai-i-200-lei-1945-bucharest-mint-ngc-ms65/"
+    },
+    {
+      "clip": "2000-lei-1946-ms64-pegasus-3d-rotatie",
+      "coin": "2000 lei 1946 Bucuresti, Mihai I (alama), NGC MS64 (grad de pe eticheta capsulei din fotografie)",
+      "lot_page": "https://pegasusauctions.com/product/am324-romania-mihai-i-2000-lei-1946-bucharest-mint-ngc-ms64/"
+    },
+    {
+      "clip": "25-lei-1906-aur-ms63-pegasus-3d-rotatie",
+      "coin": "25 lei 1906 Bruxelles, 40 de ani de domnie Carol I, aur, NGC MS63 (cert. 2788537-006)",
+      "lot_page": "https://pegasusauctions.com/product/b74-romania-carol-i-25-lei-1906-brussels-gold-ngc-ms63/"
+    },
+    {
+      "clip": "25-lei-1906-aur-ms64-sincona-3d-rotatie",
+      "coin": "25 lei 1906 Bruxelles, Carol I, 40 de ani de domnie (aur, 8,06 g, 24 000 ex.), NGC MS64 (grad din descrierea Sincona, neverificat independent)",
+      "lot_page": "https://auktionen.sincona.com/en-us/auctions/lots/164916"
+    },
+    {
+      "clip": "25-lei-1906-rotatie",
+      "coin": null,
+      "lot_page": null
+    },
+    {
+      "clip": "25-lei-1922-aur-gxf-sincona-3d-rotatie",
+      "coin": "25 lei 1922 Londra, Ferdinand I si Regina Maria, incoronare (aur, 8,06 g), Good extremely fine (grad din descrierea Sincona, neverificat independent), mici zgarieturi",
+      "lot_page": "https://auktionen.sincona.com/en-us/auctions/lots/164924"
+    },
+    {
+      "clip": "25-lei-1922-rotatie",
+      "coin": null,
+      "lot_page": null
+    },
+    {
+      "clip": "250-lei-1941-tpt-commons-3d-rotatie",
+      "coin": "250 lei 1941 Mihai I, argint, varianta cu cant \"TPT\" (Totul Pentru Tara), exemplar circulat, negradat",
+      "lot_page": null
+    },
+    {
+      "clip": "3-lei-1963-ms66-pegasus-3d-rotatie",
+      "coin": "3 lei 1963 Bucuresti, Republica Populara Romana (rafinarie petroliera), NGC MS66 (grad de pe eticheta capsulei din fotografie)",
+      "lot_page": "https://pegasusauctions.com/product/a13-577-romania-peoples-republic-3-lei-1963-bucharest-mint-schaffer-stambuliu-181-ngc-ms66/"
+    },
+    {
+      "clip": "5-bani-1867-ms66rd-pegasus-3d-rotatie-lenta",
+      "coin": "5 bani 1867 Heaton (Birmingham), Carol I Domnitor (cupru), NGC MS66 RD (grad de pe eticheta capsulei din fotografie)",
+      "lot_page": "https://pegasusauctions.com/product/am138-romania-carol-i-5-bani-1867-heaton-mint-ngc-ms66rd/"
+    },
+    {
+      "clip": "5-bani-1867-rd-mdc-rotatie",
+      "coin": "5 bani 1867 Heaton (Birmingham), cupru, NGC MS65 RD (descriere lot)",
+      "lot_page": null
+    },
+    {
+      "clip": "5-bani-1884-aunc-katz-rotatie",
+      "coin": "5 bani 1884 B Bucuresti, cupru, KM# 19, AUNC cu luciu",
+      "lot_page": null
+    },
+    {
+      "clip": "5-bani-1884-rb-pegasus-rotatie",
+      "coin": "5 bani 1884 B Bucuresti, cupru, KM# 19, UNC, \"lightly cleaned\", descris ca red brown (RB)",
+      "lot_page": null
+    },
+    {
+      "clip": "5-lei-1880-ms63-genevensis-rotatie",
+      "coin": "5 lei 1880 B argint (Carol I, Bucuresti, Kullrich), NGC MS63 (grad din descrierea lotului)",
+      "lot_page": null
+    },
+    {
+      "clip": "5-lei-1880-ms63-rotatie",
+      "coin": "5 lei 1880 B (Bucuresti), NGC MS63 (name near rim)",
+      "lot_page": null
+    },
+    {
+      "clip": "5-lei-1881-b-ms63-pegasus-3d-rotatie",
+      "coin": "5 lei 1881 B Bucuresti, Carol I ca rege, cant striat, argint, NGC MS63 (cert. 2794817-045)",
+      "lot_page": "https://pegasusauctions.com/product/v76-romania-carol-i-5-lei-1881-b-as-king-bucharest-silver-ngc-ms63/"
+    },
+    {
+      "clip": "5-lei-1881-b-xf-sincona-3d-rotatie",
+      "coin": "5 lei 1881 B Bucuresti, Carol I, titlu Domnul (argint, 24,88 g), Extremely Fine, patina frumoasa (grad din descrierea Sincona, neverificat independent)",
+      "lot_page": "https://auktionen.sincona.com/en-us/auctions/lots/174515"
+    },
+    {
+      "clip": "5-lei-1881-ms63-rotatie",
+      "coin": "5 lei 1881 B (Bucuresti), NGC MS63 (as King, reeded edge)",
+      "lot_page": null
+    },
+    {
+      "clip": "5-lei-1883-rotatie",
+      "coin": "5 lei 1883 B (Bucuresti), UNC",
+      "lot_page": null
+    },
+    {
+      "clip": "5-lei-1901-aunc-katz-rotatie",
+      "coin": "5 lei 1901 B Hamburg, argint 900, AUNC cu luciu de bataie",
+      "lot_page": null
+    },
+    {
+      "clip": "5-lei-1922-probe-nichel-sincona-3d-rotatie",
+      "coin": "5 lei 1922 Ferdinand I, PROBA din nichel (fara moneda de circulatie), Sincona Auction 83 lot 3472, Schaffer/Stambuliu 115.1.9, descris Vorzuglich-FDC (UNC conform regulii)",
+      "lot_page": "https://auktionen.sincona.com/en-us/auctions/lots/164927"
+    },
+    {
+      "clip": "5-lei-1930-paris-mihai-ms64-pegasus-3d-rotatie",
+      "coin": "5 lei 1930 Paris, Mihai I, NGC MS64 (cert. 6845547-018)",
+      "lot_page": "https://pegasusauctions.com/product/ai453-romania-mihai-i-5-lei-1930-paris-mint-ngc-ms64/"
+    },
+    {
+      "clip": "50-bani-1876-ms63-rotatie",
+      "coin": "50 bani 1876 Brussels, NGC MS63",
+      "lot_page": null
+    },
+    {
+      "clip": "50-bani-1901-au-cleaned-rotatie",
+      "coin": "50 bani 1901 Hamburg, AU (curatata), fara grad numeric",
+      "lot_page": null
+    },
+    {
+      "clip": "50-bani-1914-rotatie",
+      "coin": "50 bani 1914 (Brussels), PCGS MS65",
+      "lot_page": null
+    },
+    {
+      "clip": "50-lei-1906-aur-axf-sincona-3d-rotatie",
+      "coin": "50 lei 1906 Bruxelles, Carol I, 40 de ani de domnie (aur, 16,08 g, 28 000 ex.), About extremely fine (grad din descrierea Sincona, neverificat independent), zgarieturi",
+      "lot_page": "https://auktionen.sincona.com/en-us/auctions/lots/164915"
+    },
+    {
+      "clip": "50-lei-1906-rotatie",
+      "coin": null,
+      "lot_page": null
+    },
+    {
+      "clip": "50-lei-1922-aur-ms62-sincona-3d-rotatie",
+      "coin": "50 lei 1922 Londra, Ferdinand I si Regina Maria, incoronare (aur, 16,11 g), NGC MS62 (grad din descrierea Sincona, neverificat independent)",
+      "lot_page": "https://auktionen.sincona.com/en-us/auctions/lots/164923"
+    },
+    {
+      "clip": "500-lei-1941-ms64-pegasus-3d-rotatie",
+      "coin": "500 lei 1941 Bucuresti, Mihai I (Stefan cel Mare, Putna), argint, NGC MS64 (grad de pe eticheta capsulei din fotografie)",
+      "lot_page": "https://pegasusauctions.com/product/am855-romania-mihai-i-500-lei-1941-bucharest-mint-silver-ngc-ms64/"
+    },
+    {
+      "clip": "500-lei-1945-ms65-pegasus-3d-rotatie-lenta-fara-gheare",
+      "coin": "500 lei 1945 Bucuresti, Mihai I (alama), NGC MS65 (grad de pe eticheta capsulei din fotografie)",
+      "lot_page": "https://pegasusauctions.com/product/am323-romania-mihai-i-500-lei-1945-bucharest-mint-ngc-ms65/"
+    },
+    {
+      "clip": "500-lei-1945-ms65-pegasus-3d-rotatie-lenta",
+      "coin": "500 lei 1945 Bucuresti, Mihai I (alama), NGC MS65 (grad de pe eticheta capsulei din fotografie)",
+      "lot_page": "https://pegasusauctions.com/product/am323-romania-mihai-i-500-lei-1945-bucharest-mint-ngc-ms65/"
+    },
+    {
+      "clip": "medalie-1873-galati-argint-sincona-3d-rotatie",
+      "coin": "Medalie de argint 1873, Carol I, constructia canalizarii orasului Galati (35,05 g, 50,2 mm), Extremely fine, patina (grad din descrierea Sincona, neverificat independent). NU este moneda.",
+      "lot_page": "https://auktionen.sincona.com/en-us/auctions/lots/164911"
+    },
+    {
+      "clip": "medalie-1906-expozitie-bronz-sincona-3d-rotatie",
+      "coin": "Medalie de bronz 1906, Expozitia Generala Romana din Bucuresti, Carol I si Ferdinand I (91,33 g, 62,7 mm, Carniol), Extremely fine (grad din descrierea Sincona, neverificat independent). NU este moneda.",
+      "lot_page": "https://auktionen.sincona.com/en-us/auctions/lots/164921"
+    },
+    {
+      "clip": "medalie-1948-balcescu-ms63-pegasus-3d-rotatie-lenta",
+      "coin": "Medalie de argint 1948 (25 g), Nicolae Balcescu, centenarul Revolutiei de la 1848, Republica Populara Romana, NGC MS63 (grad de pe eticheta capsulei din fotografie). NU este moneda.",
+      "lot_page": "https://pegasusauctions.com/product/am862-romania-socialist-republic-nicolae-balcescu-medal-1948-bucharest-mint-silver-ngc-ms63/"
+    }
+  ]
+}
