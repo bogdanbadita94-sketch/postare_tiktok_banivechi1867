@@ -11,11 +11,15 @@ rămâne separat, doar pentru clipuri descărcate manual.
 
 ## Postare
 
-Doar prin **TikTok Content Posting API** (oficial). Nu se folosește login automat,
-cookie-uri de sesiune sau automatizare de browser.
+Publicarea se face prin TikTok Studio, cu un browser automat care rulează în GitHub Actions
+(`.github/workflows/publish.yml`, `publish_queue.py`, `publisher.py`). Utilizatorul a acceptat
+riscul (automatizarea nu este o metodă oficială TikTok; contul poate fi restricționat).
 
-Status: în configurare — aplicația TikTok for Developers nu este încă creată/aprobată,
-contul TikTok de destinație nu este încă stabilit. Până la auditul aplicației,
-TikTok permite doar postări private (SELF_ONLY).
-
-Secretele (client secret, token-uri) nu se salvează niciodată în acest repo.
+- Coada: `pachete/queue.json`. La fiecare oră workflow-ul publică cel mult **un** clip scadent.
+  Cu `auto=false` se publică doar clipul de test (slot 0); după test reușit se setează
+  `auto=true` și `start`, iar restul ies la `interval_hours` (2 ore).
+- Evidența: `state/publishing.json` (actualizată de workflow). Un clip rămas în
+  `submitting`/`needs_attention` oprește tot până la verificare manuală.
+- Sesiunea contului: secretul GitHub `TIKTOK_STORAGE_STATE_BANI_VECHI1867` al acestui repo.
+  Se obține cu `scripts/auth_tiktok.py` pe laptop (vezi pașii din repo-ul vechi, `MIGRARE-CONT.md`).
+  Nu se comite niciodată în repo.

@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "account": "bani.vechi1867",
+  "auto": false,
+  "interval_hours": 2,
+  "start": null,
+  "note": "auto=false: doar primul clip (test) se publica la push. Dupa test reusit se seteaza auto=true si start; restul ies la interval_hours.",
+  "items": [
+    {
+      "id": "20-lei-1890-b-sincona-lot3458",
+      "video": "videos/20-lei-1890-b-sincona-lot3458.mp4",
+      "sha256": "ba476ad8f3973b76209fd3e4989b3e76124525e6f1d74427704eccd90c130d32",
+      "duration": 9,
+      "description": "20 lei 1890 – Carol I, monedă de aur. Ai monede vechi acasă? Trimite-ne poze! #banivechi #monedevechi #numismatica #romania #aur #carol1",
+      "slot": 0
+    },
+    {
+      "id": "2-bani-1882-b-ms62bn-pegasus",
+      "video": "videos/2-bani-1882-b-ms62bn-pegasus.mp4",
+      "sha256": "81ac6adca507b5893b43093f7bdc3878fb058d9064497daaa9bf47212e56ea3d",
+      "duration": 9,
+      "description": "2 bani 1882 – Carol I Rege. Chiar și monedele mici de cupru pot valora mult. #banivechi #monedevechi #numismatica #romania #carol1",
+      "slot": 1
+    },
+    {
+      "id": "25-lei-1906-sincona-lot3462",
+      "video": "videos/25-lei-1906-sincona-lot3462.mp4",
+      "sha256": "4856abad33487b8054bfb52058ae6322427a041486183a86e4af0873bba6d988",
+      "duration": 9,
+      "description": "25 lei 1906 – jubileul de 40 de ani al lui Carol I, aur. Doar 24.000 de exemplare! #banivechi #monedevechi #numismatica #romania #aur #1906",
+      "slot": 2
+    },
+    {
+      "id": "20-lei-1943-ms64-pegasus",
+      "video": "videos/20-lei-1943-ms64-pegasus.mp4",
+      "sha256": "6478254b108ac22b0e53173513780882b32538bf5ce76f65bdea3fc25c354a1a",
+      "duration": 9,
+      "description": "20 lei 1943 – Regatul României. Ai prin casă monede din anii '40? Trimite-ne poze! #banivechi #monedevechi #numismatica #romania #mihai1",
+      "slot": 3
+    },
+    {
+      "id": "10-bani-1867-ms63bn-pegasus",
+      "video": "videos/10-bani-1867-ms63bn-pegasus.mp4",
+      "sha256": "46fd104b13392c3e00820ff941ee847ca9592b1e54d6214217ef7c576f806490",
+      "duration": 9,
+      "description": "10 bani 1867 – prima monedă a României moderne. #banivechi #monedevechi #numismatica #romania #1867",
+      "slot": 4
+    },
+    {
+      "id": "2-lei-1924-proba-ms64-pegasus",
+      "video": "videos/2-lei-1924-proba-ms64-pegasus.mp4",
+      "sha256": "68fb05a9fa1233448e1c5449a882824be604a089219881538747db0b5e490974",
+      "duration": 9,
+      "description": "2 lei 1924 – probă ESSAI, Ferdinand I. Probele monetare sunt foarte rare! #banivechi #monedevechi #numismatica #romania #ferdinand",
+      "slot": 5
+    },
+    {
+      "id": "20-lei-1906-sincona-lot3464",
+      "video": "videos/20-lei-1906-sincona-lot3464.mp4",
+      "sha256": "25e406a698d39ce51c323b9de2eb206283d11591d906ae25b80d8cae330448b1",
+      "duration": 9,
+      "description": "20 lei 1906 – Carol I Domnul și Rege, aur. Doar 15.000 de exemplare! #banivechi #monedevechi #numismatica #romania #aur #1906",
+      "slot": 6
+    }
+  ]
+}
