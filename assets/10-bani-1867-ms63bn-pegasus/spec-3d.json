@@ -1,0 +1,39 @@
+{
+  "duration": 9,
+  "ease": 0.8,
+  "screen_radius": 470,
+  "centre_y": 885,
+  "half_thickness": 0.06,
+  "camera_distance": 7.0,
+  "reeds": 130,
+  "supersample": 2,
+  "faces": [
+    {
+      "side": "obverse",
+      "path": "assets/10-bani-1867-ms63bn-pegasus/pegasus-al627-fara-gheare.png",
+      "sha256": "940b88549b1a3c08f5bdeee2f68d2865251223f3aa79b8b1ea4744ed9488afb8",
+      "ellipse": {
+        "cx": 1045.7,
+        "cy": 236.33,
+        "a": 237.34,
+        "b": 237.37,
+        "angle": 48.97
+      },
+      "inset": 2.0
+    },
+    {
+      "side": "reverse",
+      "path": "assets/10-bani-1867-ms63bn-pegasus/pegasus-al627-fara-gheare.png",
+      "sha256": "940b88549b1a3c08f5bdeee2f68d2865251223f3aa79b8b1ea4744ed9488afb8",
+      "ellipse": {
+        "cx": 1045.57,
+        "cy": 784.76,
+        "a": 237.29,
+        "b": 237.59,
+        "angle": 79.78
+      },
+      "inset": 2.0
+    }
+  ],
+  "turns": 0.85
+}

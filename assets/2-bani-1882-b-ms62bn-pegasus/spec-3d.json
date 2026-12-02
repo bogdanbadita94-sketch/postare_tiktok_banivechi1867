@@ -1,0 +1,39 @@
+{
+  "duration": 9,
+  "ease": 0.8,
+  "screen_radius": 470,
+  "centre_y": 885,
+  "half_thickness": 0.06,
+  "camera_distance": 7.0,
+  "reeds": 130,
+  "supersample": 2,
+  "faces": [
+    {
+      "side": "obverse",
+      "path": "assets/2-bani-1882-b-ms62bn-pegasus/pegasus-al850-fara-gheare.png",
+      "sha256": "e4086d97fd9aeb947c33c853f865fd9da8c82fa2f7441c10612251f3e79cd6c1",
+      "ellipse": {
+        "cx": 1093.81,
+        "cy": 246.86,
+        "a": 245.32,
+        "b": 248.35,
+        "angle": 167.71
+      },
+      "inset": 2.5
+    },
+    {
+      "side": "reverse",
+      "path": "assets/2-bani-1882-b-ms62bn-pegasus/pegasus-al850-fara-gheare.png",
+      "sha256": "e4086d97fd9aeb947c33c853f865fd9da8c82fa2f7441c10612251f3e79cd6c1",
+      "ellipse": {
+        "cx": 1094.37,
+        "cy": 812.8,
+        "a": 244.83,
+        "b": 247.46,
+        "angle": 152.95
+      },
+      "inset": 2.5
+    }
+  ],
+  "turns": 0.85
+}

@@ -1,0 +1,39 @@
+{
+  "duration": 9,
+  "ease": 0.8,
+  "screen_radius": 470,
+  "centre_y": 885,
+  "half_thickness": 0.06,
+  "camera_distance": 7.0,
+  "reeds": 130,
+  "supersample": 2,
+  "faces": [
+    {
+      "side": "obverse",
+      "path": "assets/20-lei-1890-b-sincona-lot3458/sincona-auction83-lot3458.webp",
+      "sha256": "4521ff80abe9a91bdcbb0c70bdea4ebad3c4df64da655c43514a40f2156c1451",
+      "ellipse": {
+        "cx": 497.43,
+        "cy": 498.44,
+        "a": 492.18,
+        "b": 493.79,
+        "angle": 4.66
+      },
+      "inset": 1.5
+    },
+    {
+      "side": "reverse",
+      "path": "assets/20-lei-1890-b-sincona-lot3458/sincona-auction83-lot3458.webp",
+      "sha256": "4521ff80abe9a91bdcbb0c70bdea4ebad3c4df64da655c43514a40f2156c1451",
+      "ellipse": {
+        "cx": 1502.02,
+        "cy": 498.37,
+        "a": 492.36,
+        "b": 492.86,
+        "angle": 8.59
+      },
+      "inset": 1.5
+    }
+  ],
+  "turns": 0.85
+}

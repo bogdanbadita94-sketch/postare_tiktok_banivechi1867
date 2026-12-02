@@ -1,3 +1,38 @@
 {
-  "posted": []
+  "posted": [],
+  "pachete": [
+    {
+      "data": "2026-12-02",
+      "clipuri": [
+        {
+          "nume": "20-lei-1890-b-sincona-lot3458",
+          "ora": "09:00"
+        },
+        {
+          "nume": "2-bani-1882-b-ms62bn-pegasus",
+          "ora": "11:00"
+        },
+        {
+          "nume": "25-lei-1906-sincona-lot3462",
+          "ora": "13:00"
+        },
+        {
+          "nume": "20-lei-1943-ms64-pegasus",
+          "ora": "15:00"
+        },
+        {
+          "nume": "10-bani-1867-ms63bn-pegasus",
+          "ora": "17:00"
+        },
+        {
+          "nume": "2-lei-1924-proba-ms64-pegasus",
+          "ora": "19:00"
+        },
+        {
+          "nume": "20-lei-1906-sincona-lot3464",
+          "ora": "21:00"
+        }
+      ]
+    }
+  ]
 }

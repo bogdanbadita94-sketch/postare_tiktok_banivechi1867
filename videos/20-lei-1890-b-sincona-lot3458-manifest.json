@@ -1,0 +1,26 @@
+{
+  "status": "pachet_pentru_programare_manuala",
+  "delivered_coin": "20 lei 1890 B, Carol I, aur (6,45 g), Good extremely fine",
+  "file": "videos/20-lei-1890-b-sincona-lot3458.mp4",
+  "sha256": "ba476ad8f3973b76209fd3e4989b3e76124525e6f1d74427704eccd90c130d32",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "duration_s": 9,
+    "audio": false
+  },
+  "rotation": {
+    "turns": 0.85,
+    "note": "306 grade in 9 s (rotire lenta)"
+  },
+  "source": {
+    "lot": "Sincona Auction 83, lot 3458 — https://auktionen.sincona.com/en-us/auctions/lots/164913",
+    "photo_file": "assets/20-lei-1890-b-sincona-lot3458/sincona-auction83-lot3458.webp"
+  },
+  "processing": "Fotografie originala, decupata pe margine si reesantionata. Umbrire, cant si reflexie generate.",
+  "schedule": {
+    "date": "2026-12-02 sau ziua aleasa",
+    "time": "09:00 (Europe/Bucharest)"
+  },
+  "caption": "20 lei 1890 – Carol I, monedă de aur 🇷🇴 Ai monede vechi acasă? Trimite-ne poze! #banivechi #monedevechi #numismatica #romania #aur #carol1"
+}

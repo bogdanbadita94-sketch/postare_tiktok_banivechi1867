@@ -1,0 +1,39 @@
+{
+  "duration": 9,
+  "ease": 0.8,
+  "screen_radius": 470,
+  "centre_y": 885,
+  "half_thickness": 0.06,
+  "camera_distance": 7.0,
+  "reeds": 130,
+  "supersample": 2,
+  "faces": [
+    {
+      "side": "obverse",
+      "path": "assets/2-lei-1924-proba-ms64-pegasus/pegasus-am943-fara-gheare.png",
+      "sha256": "0e1d9a89ef30b9386417a39532d77634c282a8b43afdc3322358058ce3404f1b",
+      "ellipse": {
+        "cx": 1065.94,
+        "cy": 244.96,
+        "a": 245.79,
+        "b": 245.89,
+        "angle": 161.43
+      },
+      "inset": 2.0
+    },
+    {
+      "side": "reverse",
+      "path": "assets/2-lei-1924-proba-ms64-pegasus/pegasus-am943-fara-gheare.png",
+      "sha256": "0e1d9a89ef30b9386417a39532d77634c282a8b43afdc3322358058ce3404f1b",
+      "ellipse": {
+        "cx": 1066.64,
+        "cy": 794.44,
+        "a": 245.09,
+        "b": 245.79,
+        "angle": 0.24
+      },
+      "inset": 2.0
+    }
+  ],
+  "turns": 0.85
+}

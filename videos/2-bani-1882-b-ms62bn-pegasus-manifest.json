@@ -1,0 +1,26 @@
+{
+  "status": "pachet_pentru_programare_manuala",
+  "delivered_coin": "2 bani 1882 B, Carol I, cupru, NGC MS62 BN",
+  "file": "videos/2-bani-1882-b-ms62bn-pegasus.mp4",
+  "sha256": "81ac6adca507b5893b43093f7bdc3878fb058d9064497daaa9bf47212e56ea3d",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "duration_s": 9,
+    "audio": false
+  },
+  "rotation": {
+    "turns": 0.85,
+    "note": "306 grade in 9 s (rotire lenta)"
+  },
+  "source": {
+    "lot": "Pegasus Auctions AL850 — https://pegasusauctions.com/product/al850-romania-carol-i-2-bani-1882-b-bucharest-mint-ngc-ms62bn/",
+    "photo_file": "assets/2-bani-1882-b-ms62bn-pegasus/pegasus-al850-fara-gheare.png"
+  },
+  "processing": "Fotografie originala, decupata pe margine si reesantionata. Ghearele capsulei NGC eliminate cu scripts/fill_claws.py (+ fill_notches.py), bordura reconstruita din bordura reala a aceleiasi monede (aprobat de utilizator, regula permanenta). Umbrire, cant si reflexie generate.",
+  "schedule": {
+    "date": "2026-12-02 sau ziua aleasa",
+    "time": "11:00 (Europe/Bucharest)"
+  },
+  "caption": "2 bani 1882 – Carol I Rege 🇷🇴 Chiar și monedele mici de cupru pot valora mult. #banivechi #monedevechi #numismatica #romania #carol1"
+}

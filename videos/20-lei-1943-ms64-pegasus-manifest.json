@@ -1,0 +1,26 @@
+{
+  "status": "pachet_pentru_programare_manuala",
+  "delivered_coin": "20 lei 1943, Regatul României (Mihai I), NGC MS64",
+  "file": "videos/20-lei-1943-ms64-pegasus.mp4",
+  "sha256": "6478254b108ac22b0e53173513780882b32538bf5ce76f65bdea3fc25c354a1a",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "duration_s": 9,
+    "audio": false
+  },
+  "rotation": {
+    "turns": 0.85,
+    "note": "306 grade in 9 s (rotire lenta)"
+  },
+  "source": {
+    "lot": "Pegasus Auctions AL844 — https://pegasusauctions.com/product/al844-romania-mihai-i-20-lei-1943-bucharest-mint-ngc-ms64-top-pop/",
+    "photo_file": "assets/20-lei-1943-ms64-pegasus/pegasus-al844-fara-gheare.png"
+  },
+  "processing": "Fotografie originala, decupata pe margine si reesantionata. Ghearele capsulei NGC eliminate cu scripts/fill_claws.py (+ fill_notches.py), bordura reconstruita din bordura reala a aceleiasi monede (aprobat de utilizator, regula permanenta). Umbrire, cant si reflexie generate.",
+  "schedule": {
+    "date": "2026-12-02 sau ziua aleasa",
+    "time": "15:00 (Europe/Bucharest)"
+  },
+  "caption": "20 lei 1943 – Regatul României 🇷🇴 Ai prin casă monede din anii '40? Trimite-ne poze! #banivechi #monedevechi #numismatica #romania #mihai1"
+}

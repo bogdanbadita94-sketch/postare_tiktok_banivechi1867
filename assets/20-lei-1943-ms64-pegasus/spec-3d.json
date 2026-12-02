@@ -1,0 +1,39 @@
+{
+  "duration": 9,
+  "ease": 0.8,
+  "screen_radius": 470,
+  "centre_y": 885,
+  "half_thickness": 0.06,
+  "camera_distance": 7.0,
+  "reeds": 130,
+  "supersample": 2,
+  "faces": [
+    {
+      "side": "obverse",
+      "path": "assets/20-lei-1943-ms64-pegasus/pegasus-al844-fara-gheare.png",
+      "sha256": "df0f4918498abd84cd5a690585891697bf5c75c6af0138a781479691800fe59c",
+      "ellipse": {
+        "cx": 1060.5,
+        "cy": 243.29,
+        "a": 243.55,
+        "b": 244.28,
+        "angle": 178.98
+      },
+      "inset": 2.5
+    },
+    {
+      "side": "reverse",
+      "path": "assets/20-lei-1943-ms64-pegasus/pegasus-al844-fara-gheare.png",
+      "sha256": "df0f4918498abd84cd5a690585891697bf5c75c6af0138a781479691800fe59c",
+      "ellipse": {
+        "cx": 1060.5,
+        "cy": 796.52,
+        "a": 243.54,
+        "b": 245.06,
+        "angle": 177.99
+      },
+      "inset": 2.5
+    }
+  ],
+  "turns": 0.85
+}

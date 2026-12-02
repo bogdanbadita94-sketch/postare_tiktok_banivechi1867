@@ -1,0 +1,26 @@
+{
+  "status": "pachet_pentru_programare_manuala",
+  "delivered_coin": "2 lei 1924 Poissy, Ferdinand I, PROBĂ (ESSAI) cupru-nichel, NGC MS64",
+  "file": "videos/2-lei-1924-proba-ms64-pegasus.mp4",
+  "sha256": "68fb05a9fa1233448e1c5449a882824be604a089219881538747db0b5e490974",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "duration_s": 9,
+    "audio": false
+  },
+  "rotation": {
+    "turns": 0.85,
+    "note": "306 grade in 9 s (rotire lenta)"
+  },
+  "source": {
+    "lot": "Pegasus Auctions AM943 — https://pegasusauctions.com/product/am943-romania-ferdinand-i-pattern-essai-2-lei-1924-poissy-mint-schaffer-stambuliu-134-1-8-ngc-ms64/",
+    "photo_file": "assets/2-lei-1924-proba-ms64-pegasus/pegasus-am943-fara-gheare.png"
+  },
+  "processing": "Fotografie originala, decupata pe margine si reesantionata. Ghearele capsulei NGC eliminate cu scripts/fill_claws.py (+ fill_notches.py), bordura reconstruita din bordura reala a aceleiasi monede (aprobat de utilizator, regula permanenta). Umbrire, cant si reflexie generate.",
+  "schedule": {
+    "date": "2026-12-02 sau ziua aleasa",
+    "time": "19:00 (Europe/Bucharest)"
+  },
+  "caption": "2 lei 1924 – probă ESSAI, Ferdinand I 🇷🇴 Probele monetare sunt foarte rare! #banivechi #monedevechi #numismatica #romania #ferdinand"
+}

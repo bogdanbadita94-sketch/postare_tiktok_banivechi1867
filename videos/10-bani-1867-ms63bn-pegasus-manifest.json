@@ -1,0 +1,26 @@
+{
+  "status": "pachet_pentru_programare_manuala",
+  "delivered_coin": "10 bani 1867 Heaton, Carol I Domnitor, cupru, NGC MS63 BN",
+  "file": "videos/10-bani-1867-ms63bn-pegasus.mp4",
+  "sha256": "46fd104b13392c3e00820ff941ee847ca9592b1e54d6214217ef7c576f806490",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "duration_s": 9,
+    "audio": false
+  },
+  "rotation": {
+    "turns": 0.85,
+    "note": "306 grade in 9 s (rotire lenta)"
+  },
+  "source": {
+    "lot": "Pegasus Auctions AL627 — https://pegasusauctions.com/product/al627-romania-carol-i-10-bani-1867-heaton-mint-ngc-ms63bn/",
+    "photo_file": "assets/10-bani-1867-ms63bn-pegasus/pegasus-al627-fara-gheare.png"
+  },
+  "processing": "Fotografie originala, decupata pe margine si reesantionata. Ghearele capsulei NGC eliminate cu scripts/fill_claws.py (+ fill_notches.py), bordura reconstruita din bordura reala a aceleiasi monede (aprobat de utilizator, regula permanenta). Umbrire, cant si reflexie generate.",
+  "schedule": {
+    "date": "2026-12-02 sau ziua aleasa",
+    "time": "17:00 (Europe/Bucharest)"
+  },
+  "caption": "10 bani 1867 – prima monedă a României moderne 🇷🇴 #banivechi #monedevechi #numismatica #romania #1867"
+}

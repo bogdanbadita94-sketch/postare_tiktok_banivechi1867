@@ -1,0 +1,26 @@
+{
+  "status": "pachet_pentru_programare_manuala",
+  "delivered_coin": "25 lei 1906 Bruxelles, Carol I, 40 de ani de domnie, aur (8,04 g), Good extremely fine",
+  "file": "videos/25-lei-1906-sincona-lot3462.mp4",
+  "sha256": "4856abad33487b8054bfb52058ae6322427a041486183a86e4af0873bba6d988",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "duration_s": 9,
+    "audio": false
+  },
+  "rotation": {
+    "turns": 0.85,
+    "note": "306 grade in 9 s (rotire lenta)"
+  },
+  "source": {
+    "lot": "Sincona Auction 83, lot 3462 — https://auktionen.sincona.com/en-us/auctions/lots/164917",
+    "photo_file": "assets/25-lei-1906-sincona-lot3462/sincona-auction83-lot3462.webp"
+  },
+  "processing": "Fotografie originala, decupata pe margine si reesantionata. Umbrire, cant si reflexie generate.",
+  "schedule": {
+    "date": "2026-12-02 sau ziua aleasa",
+    "time": "13:00 (Europe/Bucharest)"
+  },
+  "caption": "25 lei 1906 – jubileul de 40 de ani al lui Carol I, aur 🇷🇴 Doar 24.000 de exemplare! #banivechi #monedevechi #numismatica #romania #aur #1906"
+}

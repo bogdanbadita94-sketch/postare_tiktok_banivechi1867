@@ -1,0 +1,26 @@
+{
+  "status": "pachet_pentru_programare_manuala",
+  "delivered_coin": "20 lei 1906 Bruxelles, Carol I, 40 de ani de domnie (Domnul/Rege), aur (6,46 g), Good extremely fine",
+  "file": "videos/20-lei-1906-sincona-lot3464.mp4",
+  "sha256": "25e406a698d39ce51c323b9de2eb206283d11591d906ae25b80d8cae330448b1",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "duration_s": 9,
+    "audio": false
+  },
+  "rotation": {
+    "turns": 0.85,
+    "note": "306 grade in 9 s (rotire lenta)"
+  },
+  "source": {
+    "lot": "Sincona Auction 83, lot 3464 — https://auktionen.sincona.com/en-us/auctions/lots/164919",
+    "photo_file": "assets/20-lei-1906-sincona-lot3464/sincona-auction83-lot3464.webp"
+  },
+  "processing": "Fotografie originala, decupata pe margine si reesantionata. Umbrire, cant si reflexie generate.",
+  "schedule": {
+    "date": "2026-12-02 sau ziua aleasa",
+    "time": "21:00 (Europe/Bucharest)"
+  },
+  "caption": "20 lei 1906 – Carol I Domnul și Rege, aur 🇷🇴 Doar 15.000 de exemplare! #banivechi #monedevechi #numismatica #romania #aur #1906"
+}
