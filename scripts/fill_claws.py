@@ -132,6 +132,9 @@ def fill_face_tight(img, cx, cy, R, rim=0.95, shift_deg=26):
             e = float(grad[band & (ds < span)].mean())
             if best is None or e < best[0]:
                 best = (e, sh)
+        if best is None:
+            # no prong-free source sector: fall back to the nearest small shift
+            best = (0.0, 18)
         t = np.radians(best[1])
         sx = (cx + dx * np.cos(t) - dy * np.sin(t)).astype(np.float32)
         sy = (cy + dx * np.sin(t) + dy * np.cos(t)).astype(np.float32)
