@@ -22,6 +22,9 @@ sys.path.insert(0, str(Path(__file__).parent))
 from render_rotation import BOTTOM, EDGE_MARGIN, FPS, HEIGHT, TOP, WIDTH, band, fitted_font  # noqa: E402
 
 
+MIN_SOURCE_DIAMETER = 800
+
+
 def load_face(face):
     data = Path(face["path"]).read_bytes()
     if hashlib.sha256(data).hexdigest() != face["sha256"]:
@@ -29,6 +32,12 @@ def load_face(face):
     img = cv2.cvtColor(cv2.imread(face["path"], cv2.IMREAD_COLOR), cv2.COLOR_BGR2RGB).astype(np.float32) / 255.0
     e = face["ellipse"]
     r = (e["a"] + e["b"]) / 2 - face.get("inset", 1.5)
+    # Regula 800 px (7 dec 2026): moneda din fotografia sursă trebuie să aibă
+    # diametrul de minimum 800 px. Excepție doar pentru pozele trimise de utilizator.
+    diameter = e["a"] + e["b"]
+    if diameter < MIN_SOURCE_DIAMETER and not face.get("user_photo"):
+        raise ValueError(
+            f"{face['path']}: moneda are {diameter:.0f} px diametru în sursă; minimum {MIN_SOURCE_DIAMETER} px")
     return img, e["cx"], e["cy"], r
 
 
@@ -91,12 +100,16 @@ def render(spec, out_path, frames_dir=None):
     bgv = np.clip(spot + glow, 0, 255)
     bg = np.stack([bgv * 1.0, bgv * 0.88, bgv * 0.72], -1)
     base = Image.fromarray(bg.astype(np.uint8))
-    draw = ImageDraw.Draw(base)
-    top_font, bottom_font = fitted_font(TOP), fitted_font(BOTTOM)
-    t0, t1 = band(draw, TOP, top_font, top=EDGE_MARGIN)
-    b0, b1 = band(draw, BOTTOM, bottom_font, bottom=HEIGHT - EDGE_MARGIN)
-    if t1 > Y0 - Rs or b0 < floor_y + 60:
-        raise ValueError("layout does not fit")
+    if spec.get("no_text"):
+        # clip with the coin only (no text bands), on request
+        t0 = t1 = b0 = b1 = None
+    else:
+        draw = ImageDraw.Draw(base)
+        top_font, bottom_font = fitted_font(TOP), fitted_font(BOTTOM)
+        t0, t1 = band(draw, TOP, top_font, top=EDGE_MARGIN)
+        b0, b1 = band(draw, BOTTOM, bottom_font, bottom=HEIGHT - EDGE_MARGIN)
+        if t1 > Y0 - Rs or b0 < floor_y + 60:
+            raise ValueError("layout does not fit")
     base_arr = np.asarray(base).astype(np.float32) / 255.0
 
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",

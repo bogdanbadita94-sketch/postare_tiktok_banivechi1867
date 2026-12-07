@@ -30,6 +30,8 @@ Când utilizatorul spune „surprinde-mă” (sau o formulare apropiată), nu ce
 - FĂRĂ SUNET: export fără pistă audio, fără muzică sau efecte.
 
 ## Monede și fotografii
+- REGULA 800 px (7 decembrie 2026, de la utilizator): folosește numai fotografii în care moneda are diametrul de minimum 800 px în sursă. `scripts/render_3d.py` refuză automat fețele sub 800 px (excepție doar pentru pozele trimise de utilizator, marcate `"user_photo": true`). Pegasus (~400–520 px) nu mai este acceptat; caută la Sincona (~980 px), Künker, Heritage, NGC/PCGS imagini mari.
+- Dacă nu găsești o monedă românească cu poze de minimum 800 px, caută monede din Transilvania (Siebenbürgen / Transylvania: taleri, ducați, guldeni, denari ai principilor), cu aceeași regulă de 800 px.
 - Folosește fotografii reale, de calitate foarte bună, din surse numismatice credibile: Numista, RomanianCoins, NumisBids, case de licitații, PCGS, NGC.
 - Respectă anul, valoarea nominală și gradul cerut. Pentru MS, PF sau SP verifică gradarea într-o sursă de licitație sau într-un registru de certificare credibil (PCGS/NGC). Dacă nu se cere un grad, preferă exemplare UNC/Mint State certificate și menționează gradul real al exemplarului folosit.
 - Nu genera, retușa, recolora sau „înfrumuseța” moneda. Păstrează aspectul fotografiei originale; se permite doar decuparea pentru montaj.
