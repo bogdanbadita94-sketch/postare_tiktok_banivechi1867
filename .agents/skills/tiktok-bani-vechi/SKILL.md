@@ -24,6 +24,10 @@ Când utilizatorul spune „surprinde-mă” (sau o formulare apropiată), nu ce
 - Dacă nu reușești cu o monedă (fotografie blocată, lipsă de față, rezoluție mică), treci imediat la altă monedă și caută în continuare, până livrezi un videoclip. Nu aștepta indefinit o singură descărcare: reîncercarea în fundal e opțională, căutarea altei monede e obligatorie.
 - Nu cere utilizatorului opțiuni sau fotografii. Dacă chiar nu există nicio sursă utilizabilă, spune exact ce ai încercat (hosturi, erori, URL-uri) și ce ar debloca.
 
+## Răspunsul către utilizator (8 decembrie 2026, de la utilizator)
+- Trimite DOAR videoclipul, fără alte explicații.
+- Explicații scurte și sumare numai când există o problemă (ex.: nu se găsește poză ≥800 px, defect vizibil, sursă incertă). În rest: doar video și atât.
+
 ## Format
 - Câte un videoclip separat pentru fiecare monedă indicată.
 - Dacă nu se precizează altfel: maximum 10 secunde, vertical 9:16, minim Full HD (1080×1920), MP4 H.264/yuv420p, faststart, compatibil cu telefonul.
