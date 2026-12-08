@@ -28,6 +28,10 @@ Când utilizatorul spune „surprinde-mă” (sau o formulare apropiată), nu ce
 - Trimite DOAR videoclipul, fără alte explicații.
 - Explicații scurte și sumare numai când există o problemă (ex.: nu se găsește poză ≥800 px, defect vizibil, sursă incertă). În rest: doar video și atât.
 
+## Fără repetări (8 decembrie 2026, de la utilizator)
+- NICIODATĂ nu face video cu o monedă pentru care există deja un video în trecut, chiar dacă găsești alte poze, alt exemplar, alt grad sau altă variantă de revers. „Aceeași monedă” = aceeași valoare nominală + același an (ex.: 100 lei 1939 = folosită, indiferent de variantă).
+- Înainte de a alege, verifică lista: `ls previews/*.mp4` în acest repo și `videos/` în repo-ul de postare; dacă valoarea+anul apar deja, alege altceva.
+
 ## Format
 - Câte un videoclip separat pentru fiecare monedă indicată.
 - Dacă nu se precizează altfel: maximum 10 secunde, vertical 9:16, minim Full HD (1080×1920), MP4 H.264/yuv420p, faststart, compatibil cu telefonul.
