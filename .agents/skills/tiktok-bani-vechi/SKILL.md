@@ -12,7 +12,7 @@ Când utilizatorul spune „surprinde-mă” (sau o formulare apropiată), nu ce
 - Alege o monedă românească pe care n-ai mai făcut-o. Nu repeta ultimele 3 clipuri-surpriză: 20 lei 1939 (Sincona 3485), 20 lei 1930 London Mihai I (Pegasus am310), 10 lei 1930 Paris Carol II (Pegasus am312). Verifică manifestele din previews/ înainte de a alege.
 - Caută pe toate sursele permise (acsearch, Katz, CoinArchives, Sincona, Künker, Pegasus, CNG, NumisBids, Numisquare, RomanianCoins etc.), nu doar pe una. Continuă până găsești o monedă care se potrivește; nu te opri la prima încercare eșuată.
 - Calitate: fotografie reală, 2000 px sau 1500 px raw, cu ambele fețe complete și fără carcasă tăind marginea. Moneda trebuie să aibă cel puțin ~900 px pe lat în sursă. Mărire permisă până la 2,1×; peste 2,1× nu folosi sursa (nu cere aprobare, caută alta).
-- Grad: MS preferat; AU58/AUNC doar dacă nu există MS cu fotografie bună. Fotografia și gradul trebuie să fie din aceeași sursă (aceeași piesă).
+- Grad: OBLIGATORIU minimum XF (vezi „REGULA GRAD MINIM XF” de mai jos); MS/UNC preferat, apoi AU/AUNC, apoi XF. Fotografia și gradul trebuie să fie din aceeași sursă (aceeași piesă).
 - Stil: rotire 3D, moneda în picioare, cu cant, umbre și reflexie, ca în clipul de referință din noiembrie 2026 (`scripts/render_3d.py`).
 - Livrare: clip în previews/ cu manifest JSON (sursă, hash-uri, grad, mărire, limitări), commit și push pe branch-ul de lucru, apoi trimite fișierul utilizatorului. Dacă o limitare de calitate rămâne, spune-o în mesajul final, dar nu opri livrarea.
 - Nu întreba utilizatorul ce monedă vrea și nu-i cere să trimită poze. Dacă după toate sursele nu găsești nimic care respectă regulile, spune exact ce ai verificat și ce blochează.
@@ -108,7 +108,7 @@ Consideră UNC orice descriere care indică o monedă necirculată, inclusiv:
 - Rusă: UNC, Пруф-подобный (nu contează ca UNC dacă e proof)
 Termeni de bază explicit acceptați (obligatoriu, indiferent de limbă): SPL, FDC, SPL/FDC, Stempelglanz (St., Stgl., vz-St.).
 Termeni acceptați suplimentar la cererea utilizatorului (20 noiembrie 2026): AU, aUNC, aunc, AUNC.
-Excludere: VF, XF, EF, F, VG și orice grad sub AU. Dacă o sursă scrie „SPL/FDC”, „SPL-FDC” sau „Q.FDC”, e acceptat ca UNC conform regulii utilizatorului.
+Excludere: VF, F, VG și orice grad sub XF (XF/EF acceptat de la 15 dec 2026, vezi regula de mai jos). Dacă o sursă scrie „SPL/FDC”, „SPL-FDC” sau „Q.FDC”, e acceptat ca UNC conform regulii utilizatorului.
 
 ## Unelte și surse care funcționează din cloud
 - Utilizatorul NU trimite și NU încarcă fotografii, niciodată. Cererea de a trimite poze este interzisă: caută, descarcă, verifică și montează singur. Dacă nu găsești fotografia cerută (de ex. gradul MS), cauți în continuare: alte licitații, alți ani sau alte surse din lista de mai jos, până găsești un exemplar cu fotografie mare.
